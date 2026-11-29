@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{SITE_TITLE}}</title>
+  <meta name="description" content="{{SITE_DESCRIPTION}}">
+  <meta name="theme-color" content="#12160f">
+  <meta property="og:title" content="{{SITE_NAME}}">
+  <meta property="og:description" content="{{SITE_DESCRIPTION}}">
+  <meta property="og:type" content="website">
+  <link rel="canonical" href="{{SITE_URL}}/">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到正文</a>
+
+  <header class="site-header wrap">
+    <a class="brand" href="index.html" aria-label="{{SITE_NAME}} · 首页">
+      <span class="brand-mark" aria-hidden="true">{{SITE_MARK}}</span>
+      <span class="brand-copy">
+        <strong>{{SITE_NAME}}</strong>
+        <small>FIELD NOTES · KARDS</small>
+      </span>
+    </a>
+    <nav class="site-nav" aria-label="主导航">
+      <a href="#decks">卡组</a>
+      <a href="#latest" aria-current="page">文章</a>
+      <a href="about.html">关于</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero wrap" aria-labelledby="site-title">
+      <div class="hero-copy">
+        <p class="eyebrow">{{HERO_EYEBROW}}</p>
+        <h1 id="site-title">{{HERO_TITLE}}</h1>
+        <p class="lede">{{HERO_LEDE}}</p>
+        <div class="hero-meta">
+          <span>卡组档案</span>
+          <span>对局复盘</span>
+          <span>版本观察</span>
+        </div>
+      </div>
+      <aside class="hero-stamp" aria-hidden="true">
+        <span class="stamp-top">KARDS</span>
+        <strong>FRONTLINE<br>NOTES</strong>
+        <span class="stamp-bottom">EST. 2026</span>
+      </aside>
+    </section>
+
+    {{DECK_SECTION}}
+
+    <section class="post-index wrap" id="latest" aria-labelledby="latest-posts">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Dispatches</p>
+          <h2 id="latest-posts">最新文章</h2>
+        </div>
+        <span>共 {{POST_COUNT}} 篇</span>
+      </div>
+      <ol class="post-list">
+{{POST_LIST}}
+      </ol>
+    </section>
+  </main>
+
+  <footer class="site-footer wrap">
+    <p>© {{YEAR}} {{SITE_NAME}}</p>
+    <p>非官方粉丝站，与 1939 Games 无关。KARDS 及相关素材版权归其所有者。</p>
+  </footer>
+
+  <script src="assets/deck-actions.js"></script>
+</body>
+</html>

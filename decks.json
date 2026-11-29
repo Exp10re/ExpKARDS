@@ -1,1 +1,15 @@
-[]
+[
+  {
+    "id": "deck-4a456d3a-b4c2-4784-9598-8fbb39108b9d",
+    "name": "前线测试卡组",
+    "faction": "测试阵营",
+    "format": "标准",
+    "code": "",
+    "intro": "这是一条 UI 测试卡组，发布验证后会自动删除。",
+    "image": "",
+    "postSlug": "welcome-frontline",
+    "sort": 100,
+    "visible": true,
+    "updatedAt": "2026-11-29T09:08:48.993Z"
+  }
+]

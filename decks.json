@@ -54,5 +54,32 @@
     "thumbnail": "",
     "visible": true,
     "updatedAt": "2026-11-29T19:00:17.808Z"
+  },
+  {
+    "id": "deck-8e0abc29-4f87-4eaa-886e-f88af7e63971",
+    "slug": "britain-japan-tempo",
+    "name": "英日炸槽",
+    "faction": "英国 / 日本",
+    "mainFaction": "英国",
+    "mainFactionSlug": "britain",
+    "allyFaction": "日本",
+    "allyFactionSlug": "japan",
+    "playstyle": "节奏",
+    "playstyleSlug": "tempo",
+    "format": "预备",
+    "code": "[26.09 Fallen.]\nMajor power: britain\nAlly: japan\nHQ: LONDON\n\nbritain:\n1x (1K) 85 PIONEER COMPANY\n2x (1K) MIDDLESEX REGIMENT\n4x (1K) No. 46 COMMANDO\n4x (1K) No. 9 COMMANDO\n1x (1K) PROTECTED CONVOY\n4x (2K) 2nd WEST AFRICA\n1x (3K) ULTRA\n1x (4K) 70th BRIGADE\n1x (4K) DAYLIGHT BOMBING\n2x (4K) MOSQUITO B Mk IV\n1x (4K) SINCERELY YOURS\n2x (4K) THE HOLY BOYS\n1x (5K) BLACK WATCH\n1x (5K) SHELLING\n1x (6K) WAVE AFTER WAVE\n1x (7K) CHURCHILL Mk III AVRE\n1x (7K) QUEEN'S OWN\n1x (7K) WELLINGTON\n\njapan:\n3x (2K) 238th REGIMENT\n3x (3K) YOKOSUKA E14Y\n1x (4K) J2M RAIDEN\n2x (4K) SOUTHERN PLAN\n\n%%23|0a0B0w191dEagFjelroopWsQtT;DQjOsRw8;tKzs;DRoxyH",
+    "intro": "依靠西非的强力检索在前期快速打出炸槽卡压制对手节奏，中期依靠晴天以及飞机进行消耗，完成斩杀。",
+    "detail": "",
+    "image": "assets/images/2026/11/67ad74d0335f812f.webp",
+    "postSlugs": [],
+    "sort": 100,
+    "date": "2026-09-29",
+    "featured": true,
+    "live": false,
+    "version": "火山环带版本",
+    "author": "我要飞",
+    "thumbnail": "",
+    "visible": true,
+    "updatedAt": "2026-11-29T19:02:59.495Z"
   }
 ]

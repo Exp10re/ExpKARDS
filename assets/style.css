@@ -637,6 +637,63 @@ html.intro-enabled body {
   gap: 18px;
 }
 
+.featured-deck-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.featured-deck-grid .deck-image {
+  height: 240px;
+}
+
+.deck-slot {
+  min-height: 420px;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  border-style: dashed;
+  background: rgba(199, 164, 90, 0.025);
+  text-align: center;
+}
+
+.deck-slot:hover {
+  border-color: var(--brass);
+  background: rgba(199, 164, 90, 0.055);
+  transform: translateY(-2px);
+}
+
+.deck-slot-mark {
+  display: grid;
+  width: 46px;
+  height: 46px;
+  place-items: center;
+  border: 1px dashed var(--brass-soft);
+  border-radius: 50%;
+  color: var(--brass);
+  font-family: var(--mono);
+  font-size: 22px;
+  font-weight: 300;
+  line-height: 1;
+}
+
+.deck-slot-copy {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.deck-slot-copy strong {
+  color: var(--muted);
+  font-family: var(--serif);
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.deck-slot-copy small {
+  color: var(--faint);
+  font-family: var(--mono);
+  font-size: 9px;
+}
+
 .deck-card {
   display: flex;
   min-width: 0;

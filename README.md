@@ -30,9 +30,10 @@ decks/<slug>.html
 
 ## 友链
 
-友链配置在 `site.json` 的 `friends` 数组，构建后会显示在页面底部「友链」区和导航里。当前指向日常博客：
+友链配置在 `site.json` 的 `friends` 数组，构建后会显示在页面底部「友链」区和导航里。当前指向：
 
-<https://exp10re.github.io/ExpBlogTest/>
+- 日常博客：<https://exp10re.github.io/ExpBlogTest/>
+- Bilibili · Exp10re：<https://space.bilibili.com/593013582>
 
 ## 说明
 

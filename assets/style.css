@@ -923,6 +923,36 @@ a {
 
 /* ---------- deck detail ---------- */
 
+.deck-back-nav {
+  max-width: none;
+  padding-top: 20px;
+}
+
+.deck-back-button {
+  display: inline-flex;
+  min-height: 38px;
+  align-items: center;
+  gap: 8px;
+  padding: 7px 13px;
+  border: 1px solid var(--line);
+  background: var(--panel);
+  color: var(--muted);
+  font-family: var(--mono);
+  font-size: 11px;
+  letter-spacing: 0.03em;
+  text-decoration: none;
+  transition:
+    border-color 0.18s,
+    color 0.18s,
+    background 0.18s;
+}
+
+.deck-back-button:hover {
+  border-color: var(--brass-soft);
+  background: var(--panel-2);
+  color: var(--brass);
+}
+
 .deck-detail-header {
   padding: 38px 0 30px;
   border-bottom: 1px solid var(--line-strong);
@@ -1084,15 +1114,25 @@ a {
 
 .deck-back-link {
   display: inline-flex;
+  align-items: center;
+  align-self: flex-start;
+  gap: 6px;
   margin-top: 14px;
-  color: var(--brass);
+  padding: 7px 10px;
+  border: 1px solid var(--line);
+  background: var(--bg-soft);
+  color: var(--muted);
   font-family: var(--mono);
   font-size: 10px;
   text-decoration: none;
+  transition:
+    border-color 0.18s,
+    color 0.18s;
 }
 
 .deck-back-link:hover {
-  color: #e3c37b;
+  border-color: var(--brass-soft);
+  color: var(--brass);
 }
 
 .deck-guide-section {
@@ -1152,6 +1192,128 @@ a {
   margin: 14px 0 0;
   color: var(--faint);
   font-size: 12px;
+}
+
+/* ---------- friends ---------- */
+
+.friends-section {
+  margin-top: 64px;
+  padding-top: 30px;
+  border-top: 1px solid var(--line-strong);
+}
+
+.friends-head {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 20px;
+  padding-bottom: 14px;
+}
+
+.friends-head .eyebrow {
+  margin-bottom: 6px;
+}
+
+.friends-head h2 {
+  margin: 0;
+  font-family: var(--serif);
+  font-size: 30px;
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+.friends-head > span {
+  color: var(--faint);
+  font-family: var(--mono);
+  font-size: 9.5px;
+}
+
+.friends-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 12px;
+}
+
+.friend-card {
+  display: grid;
+  grid-template-columns: 42px minmax(0, 1fr) auto;
+  gap: 12px;
+  align-items: center;
+  padding: 14px 16px;
+  border: 1px solid var(--line);
+  background: var(--panel);
+  text-decoration: none;
+  transition:
+    border-color 0.18s,
+    background 0.18s,
+    transform 0.18s;
+}
+
+.friend-card:hover {
+  border-color: var(--brass-soft);
+  background: var(--panel-2);
+  transform: translateY(-1px);
+}
+
+.friend-mark {
+  display: grid;
+  width: 42px;
+  height: 42px;
+  place-items: center;
+  border: 1px solid var(--brass-soft);
+  background: var(--bg);
+  color: var(--brass);
+  font-family: var(--serif);
+  font-size: 18px;
+  line-height: 1;
+}
+
+.friend-copy {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.friend-copy strong {
+  color: var(--ink);
+  font-family: var(--serif);
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.friend-copy small {
+  overflow: hidden;
+  color: var(--muted);
+  font-size: 11px;
+  line-height: 1.5;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.friend-url {
+  overflow: hidden;
+  color: var(--faint);
+  font-family: var(--mono);
+  font-size: 8.5px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.friend-arrow {
+  color: var(--brass-soft);
+  font-family: var(--mono);
+  font-size: 14px;
+  transition: color 0.18s;
+}
+
+.friend-card:hover .friend-arrow {
+  color: var(--brass);
+}
+
+.friends-section + .site-footer {
+  margin-top: 30px;
 }
 
 /* ---------- footer ---------- */
@@ -1327,6 +1489,19 @@ a {
   .post-footer {
     flex-direction: column;
     align-items: flex-start;
+  }
+
+  .friends-section {
+    margin-top: 46px;
+    padding-top: 24px;
+  }
+
+  .friends-head h2 {
+    font-size: 26px;
+  }
+
+  .friend-copy small {
+    white-space: normal;
   }
 
   .site-footer {

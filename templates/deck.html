@@ -26,7 +26,7 @@
       </span>
     </a>
     <nav class="site-nav" aria-label="主导航">
-      <a href="../index.html#decks">卡组</a>
+      <a href="../decks.html">卡组</a>
       <a href="../index.html#latest">文章</a>
       <a href="../friends.html">友链</a>
       <a href="../about.html">关于</a>
@@ -42,6 +42,7 @@
     </nav>
 
     <header class="deck-detail-header">
+      {{DECK_BADGES}}
       <div class="deck-tags">
         <span>{{DECK_FACTION}}</span>
         {{DECK_STYLE_TAG}}
@@ -83,8 +84,9 @@
             <div><dt>阵营</dt><dd>{{DECK_FACTION}}</dd></div>
             <div><dt>打法</dt><dd>{{DECK_PLAYSTYLE}}</dd></div>
             <div><dt>赛制</dt><dd>{{DECK_FORMAT}}</dd></div>
+            <div><dt>日期</dt><dd>{{DECK_DATE}}</dd></div>
           </dl>
-          <a class="deck-back-link" href="../index.html#decks">← 返回卡组推荐</a>
+          <a class="deck-back-link" href="../decks.html">← 返回卡组库</a>
         </div>
       </aside>
     </div>

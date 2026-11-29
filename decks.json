@@ -15,7 +15,9 @@
     "intro": "中速节奏卡组，靠小解牌和小节奏混过前期，中期依靠优秀的返场和质量组件打出节奏，后期利用旗子，金 KV 等优质终端进行斩杀。",
     "detail": "Re:scue//Me 个无敌卡组。",
     "image": "assets/images/2026/11/44115ba550c640a4.webp",
-    "postSlugs": [],
+    "postSlugs": [
+      "how-2-use-surveil"
+    ],
     "sort": 100,
     "date": "2026-11-29",
     "featured": true,
@@ -24,7 +26,7 @@
     "author": "无",
     "thumbnail": "",
     "visible": true,
-    "updatedAt": "2026-11-29T19:50:26.812Z"
+    "updatedAt": "2026-11-29T19:54:51.180Z"
   },
   {
     "id": "deck-f472beaf-5824-483f-abe2-b7a29b8c4a8f",

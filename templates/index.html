@@ -11,9 +11,45 @@
   <meta property="og:type" content="website">
   <link rel="canonical" href="{{SITE_URL}}/">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <script>
+    (function () {
+      try {
+        var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+        var force = /[?&]intro=1(?:&|$)/.test(location.search);
+        var seen = sessionStorage.getItem("kards-intro-seen") === "1";
+        if (!reduce && (force || !seen)) {
+          document.documentElement.classList.add("intro-enabled");
+          window.setTimeout(function () {
+            document.documentElement.classList.remove("intro-enabled");
+            try { sessionStorage.setItem("kards-intro-seen", "1"); } catch (e) {}
+          }, 5000);
+        }
+      } catch (e) {}
+    })();
+  </script>
   <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
+  <div id="intro" class="intro" aria-label="前线档案开场">
+    <div class="intro-grid" aria-hidden="true"></div>
+    <div class="intro-scan" aria-hidden="true"></div>
+    <span class="intro-corner tl" aria-hidden="true"></span>
+    <span class="intro-corner tr" aria-hidden="true"></span>
+    <span class="intro-corner bl" aria-hidden="true"></span>
+    <span class="intro-corner br" aria-hidden="true"></span>
+    <div class="intro-content">
+      <p class="intro-kicker">KARDS · FIELD NOTES</p>
+      <div class="intro-lockup">
+        <span class="intro-mark">{{SITE_MARK}}</span>
+        <span class="intro-title">前线笔记</span>
+      </div>
+      <p class="intro-sub">FRONTLINE NOTES</p>
+      <p class="intro-status">正在调取前线档案<span aria-hidden="true">…</span></p>
+      <p class="intro-meta">EST. 2026 · FILE K-001</p>
+    </div>
+    <button id="introSkip" class="intro-skip" type="button">跳过开场 <span aria-hidden="true">↗</span></button>
+  </div>
+
   <a class="skip-link" href="#main">跳到正文</a>
 
   <header class="site-header wrap">
@@ -73,5 +109,6 @@
   </footer>
 
   <script src="assets/deck-actions.js"></script>
+  <script src="assets/intro.js"></script>
 </body>
 </html>

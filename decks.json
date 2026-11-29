@@ -24,6 +24,7 @@
         "date":  "2026-11-29",
         "featured":  true,
         "live":  false,
-        "thumbnail":  ""
+        "thumbnail":  "",
+        "version":  "火山环带版本"
     }
 ]

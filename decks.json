@@ -41,7 +41,7 @@
     "playstyleSlug": "midrange",
     "format": "标准",
     "code": "[26.09 Astral 14.1]\nMajor power: japan\nAlly: anzac\nHQ: RANGOON\n\njapan:\n1x (1K) 1st SIGNAL REGIMENT\n2x (1K) 3rd YOKOSUKA\n2x (1K) 5th SASEBO SNLF\n1x (1K) EXPANSION\n2x (1K) SHIBATA REGIMENT\n3x (1K) TYPE 93\n3x (2K) 238th REGIMENT\n2x (2K) FEROCIOUS ASSAULT\n1x (3K) 2nd RAIDING BRIGADE\n1x (3K) 77th REGIMENT\n1x (3K) IJN SHINANO\n1x (3K) Ki-30 ANN\n1x (3K) Ki-46 DINAH III\n1x (3K) SPECIAL ATTACK\n3x (3K) YOKOSUKA E14Y\n1x (4K) J2M RAIDEN\n1x (6K) KAWANISHI H8K\n\nanzac:\n4x (1K) DINGO\n2x (2K) TASK FORCE 44\n1x (3K) 2/2nd PIONEERS\n2x (3K) RAAF WALRUS\n2x (4K) MATILDA FROG\n1x (4K) REPEL THE ATTACK\n\n%%3a|5Z6B6yDJEahHm6qDrky2zqzv;7aE7lktFxWy9zx;7ltKzs;xX",
-    "intro": "",
+    "intro": "中速节奏卡组，前期靠小生物打出压制力，中期靠优质天气和飞机剃头进行收割。",
     "detail": "",
     "image": "assets/images/2026/11/8d102caa17422ca7.webp",
     "postSlugs": [],
@@ -53,6 +53,6 @@
     "author": "无",
     "thumbnail": "",
     "visible": true,
-    "updatedAt": "2026-11-29T18:59:33.850Z"
+    "updatedAt": "2026-11-29T19:00:17.808Z"
   }
 ]

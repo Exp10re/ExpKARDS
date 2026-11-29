@@ -12,6 +12,7 @@
     ally: $("#filterAlly"),
     style: $("#filterStyle"),
     format: $("#filterFormat"),
+    author: $("#filterAuthor"),
     featured: $("#filterFeatured"),
     live: $("#filterLive"),
     reset: $("#resetDeckFilters"),
@@ -44,6 +45,7 @@
   addOptions(ui.ally, "ally");
   addOptions(ui.style, "style");
   addOptions(ui.format, "format");
+  addOptions(ui.author, "author");
 
   function filteredCards() {
     const query = ui.search.value.trim().toLowerCase();
@@ -53,6 +55,7 @@
       if (ui.ally.value && card.dataset.ally !== ui.ally.value) return false;
       if (ui.style.value && card.dataset.style !== ui.style.value) return false;
       if (ui.format.value && card.dataset.format !== ui.format.value) return false;
+      if (ui.author.value && card.dataset.author !== ui.author.value) return false;
       if (ui.featured.checked && card.dataset.featured !== "1") return false;
       if (ui.live.checked && card.dataset.live !== "1") return false;
       return true;
@@ -70,6 +73,7 @@
       ui.ally.value ||
       ui.style.value ||
       ui.format.value ||
+      ui.author.value ||
       ui.featured.checked ||
       ui.live.checked;
 
@@ -92,7 +96,7 @@
     window.clearTimeout(searchTimer);
     searchTimer = window.setTimeout(resetPaging, 160);
   });
-  for (const select of [ui.main, ui.ally, ui.style, ui.format]) {
+  for (const select of [ui.main, ui.ally, ui.style, ui.format, ui.author]) {
     select.addEventListener("change", resetPaging);
   }
   for (const checkbox of [ui.featured, ui.live]) {
@@ -108,6 +112,7 @@
     ui.ally.value = "";
     ui.style.value = "";
     ui.format.value = "";
+    ui.author.value = "";
     ui.featured.checked = false;
     ui.live.checked = false;
     resetPaging();

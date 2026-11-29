@@ -1567,6 +1567,10 @@ html.intro-enabled body {
   color: var(--brass);
 }
 
+.deck-author {
+  color: var(--muted);
+}
+
 .deck-detail-header .deck-badges {
   margin-bottom: 11px;
 }
@@ -1615,7 +1619,7 @@ html.intro-enabled body {
 
 .deck-library-toolbar {
   display: grid;
-  grid-template-columns: minmax(180px, 1.5fr) repeat(4, minmax(96px, 0.7fr)) auto auto auto;
+  grid-template-columns: minmax(170px, 1.5fr) repeat(5, minmax(84px, 0.7fr)) auto auto auto;
   gap: 7px;
   align-items: center;
   padding: 16px 0 10px;

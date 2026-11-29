@@ -1,6 +1,15 @@
 /* 由写作台构建生成，请勿手动编辑 */
 window.BLOG_SEARCH_INDEX = [
   {
+    "slug": "how-2-use-surveil",
+    "title": "监视的多种用法",
+    "summary": "监视，苏澳卡组中的一张巧思卡，经过合理的使用能有极其高的上限。",
+    "category": "攻略",
+    "date": "2026.11.30",
+    "url": "posts/how-2-use-surveil.html",
+    "text": "施工中 o.o"
+  },
+  {
     "slug": "welcome-frontline",
     "title": "欢迎来到前线笔记",
     "summary": "一个专门记录 KARDS 卡组、对局和版本观察的地方。",

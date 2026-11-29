@@ -81,5 +81,32 @@
     "thumbnail": "",
     "visible": true,
     "updatedAt": "2026-11-29T19:02:59.495Z"
+  },
+  {
+    "id": "deck-3f5aec83-c9e8-4241-86a4-706566f59383",
+    "slug": "japan-anzac-midrange-2",
+    "name": "日澳中速",
+    "faction": "日本 / 澳新",
+    "mainFaction": "日本",
+    "mainFactionSlug": "japan",
+    "allyFaction": "澳新",
+    "allyFactionSlug": "anzac",
+    "playstyle": "中速",
+    "playstyleSlug": "midrange",
+    "format": "标准",
+    "code": "[26.07 Astral 11.2]\nMajor power: japan\nAlly: anzac\nHQ: RANGOON\n\njapan:\n1x (1K) 1st SIGNAL REGIMENT\n2x (1K) 3rd YOKOSUKA\n2x (1K) 5th SASEBO SNLF\n2x (1K) SHIBATA REGIMENT\n2x (1K) TYPE 93\n3x (2K) 238th REGIMENT\n2x (2K) OVERPOWER\n1x (3K) 151st INFANTRY REGIMENT\n1x (3K) 2nd RAIDING BRIGADE\n1x (3K) 9th GUARDS REGIMENT\n1x (3K) IJN SHINANO\n1x (3K) IMPERIAL RESEARCH\n1x (3K) Ki-30 ANN\n1x (3K) Ki-46 DINAH III\n1x (3K) KYOTO REGIMENT\n1x (3K) SPECIAL ATTACK\n3x (3K) YOKOSUKA E14Y\n1x (6K) KAWANISHI H8K\n\nanzac:\n4x (1K) DINGO\n2x (2K) TASK FORCE 44\n2x (3K) 2/2nd PIONEERS\n3x (3K) COASTWATCHERS\n1x (3K) RAAF WALRUS\n\n%%3a|6B6yhHm6rktGx2x5znzqzvzx;7a7llktFwXy2y9;tKxYzs;xX",
+    "intro": "依靠小生物打出节奏，靠 316 和 206 的优质贴膜站场对一整个场面进行压制，拿下比赛。",
+    "detail": "",
+    "image": "assets/images/2026/11/01ee23927351aacf.webp",
+    "postSlugs": [],
+    "sort": 100,
+    "date": "2026-07-30",
+    "featured": true,
+    "live": false,
+    "version": "澳新军团版本",
+    "author": "无",
+    "thumbnail": "",
+    "visible": true,
+    "updatedAt": "2026-11-29T19:06:23.108Z"
   }
 ]

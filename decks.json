@@ -135,5 +135,32 @@
     "thumbnail": "",
     "visible": true,
     "updatedAt": "2026-11-29T19:09:17.134Z"
+  },
+  {
+    "id": "deck-2a41addf-8e02-4dd1-a265-f70b2048a3c8",
+    "slug": "germany-usa-aggro",
+    "name": "德美快攻",
+    "faction": "德国 / 美国",
+    "mainFaction": "德国",
+    "mainFactionSlug": "germany",
+    "allyFaction": "美国",
+    "allyFactionSlug": "usa",
+    "playstyle": "快攻",
+    "playstyleSlug": "aggro",
+    "format": "标准",
+    "code": "[25.02 Art is long]\nMajor power: germany\nAlly: usa\nHQ: ARDENNES\n\ngermany:\n1x (1K) 158. NACHSCHUB\n3x (1K) 738. JÄGER REGIMENT\n2x (1K) ARADO AR 196\n3x (1K) AUNT FRIEDA\n2x (1K) SUPPRESSION\n1x (2K) BLITZ DOCTRINE\n3x (2K) PANZER 35(t)\n2x (2K) WIRBELWIND\n2x (3K) BREAKTHROUGH\n2x (4K) BF 110 C ZERSTÖRER\n2x (4K) PANZER III-H\n1x (4K) PANZER III-J LATE\n1x (4K) SKY BARONS\n2x (5K) 20. PANZERGRENADIER\n1x (6K) KOMET\n\nusa:\n1x (1K) 10th ENGINEERS BATTALION\n4x (1K) 164th INFANTRY REGIMENT\n2x (1K) FOR FREEDOM\n4x (3K) CALLIOPE\n\n%%15|3b3N3YcsoPqe;2T3f3X4G4sbqjLnw;4poUqb;dlrc",
+    "intro": "依靠小生物和风琴进行控场铺场的一套风味快攻卡组。",
+    "detail": "",
+    "image": "assets/images/2026/11/66c4d542ba4f3ab6.webp",
+    "postSlugs": [],
+    "sort": 100,
+    "date": "2026-11-30",
+    "featured": true,
+    "live": false,
+    "version": "血与铁版本",
+    "author": "Exp10re",
+    "thumbnail": "",
+    "visible": true,
+    "updatedAt": "2026-11-29T19:12:16.002Z"
   }
 ]

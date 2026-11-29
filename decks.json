@@ -13,7 +13,7 @@
     "format": "标准",
     "code": "\"Re:scue//Me 2.5\"\nMajor power: soviet\nAlly: anzac\nHQ: BRYANSK\n\nsoviet:\n1x (1K) 329th ENGINEER BATTALION\n3x (1K) 3rd MORSKOI PEKHOTY\n1x (1K) 97th RIFLES\n1x (1K) EXPOSED\n1x (1K) SURVEIL\n1x (2K) 289th GATCHINA\n3x (3K) 216th GUARDS\n2x (3K) 44th SILESIA\n3x (3K) 55th RIFLES\n1x (3K) 641st RIFLES\n1x (3K) ILYUSHIN IL-10\n1x (3K) SOVIET MILITARY RESEARCH\n2x (3K) STZ-5 KATYUSHA\n1x (4K) 336th GUARDS NAVAL\n1x (5K) 909th ROSLAVL\n1x (6K) KV-1 1941\n1x (7K) VICTORY BANNERS\n1x (8K) MONASTYR\n1x (9K) 4th GUARDS RIFLES\n\nanzac:\n2x (1K) DINGO\n4x (2K) TASK FORCE 44\n2x (3K) RAAF WALRUS\n2x (4K) MATILDA FROG\n1x (4K) REPEL THE ATTACK\n1x (8K) THE ANZAC SPIRIT\n\n%%4a|8C9bDJjWppqTt3tmu4vewmwqycyXz2z5;E0wwxWxXzx;xmz0zC;y9",
     "intro": "中速节奏卡组，靠小解牌和小节奏混过前期，中期依靠优秀的返场和质量组件打出节奏，后期利用旗子，金 KV 等优质终端进行斩杀。",
-    "detail": "![](../assets/images/2026/11/c686c46fabe768ef.webp)\n\n喵呜喵呜喵呜！",
+    "detail": "Re:scue//Me 个无敌卡组。",
     "image": "assets/images/2026/11/44115ba550c640a4.webp",
     "postSlugs": [
       "welcome-frontline"
@@ -25,6 +25,6 @@
     "version": "火山环带版本",
     "thumbnail": "",
     "visible": true,
-    "updatedAt": "2026-11-29T18:48:56.878Z"
+    "updatedAt": "2026-11-29T18:49:31.271Z"
   }
 ]

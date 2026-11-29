@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{DECK_NAME}} · {{SITE_NAME}}</title>
+  <meta name="description" content="{{DESCRIPTION}}">
+  <meta name="theme-color" content="#12160f">
+  <meta property="og:title" content="{{DECK_NAME}}">
+  <meta property="og:description" content="{{DESCRIPTION}}">
+  <meta property="og:type" content="article">
+  <link rel="canonical" href="{{SITE_URL}}/decks/{{DECK_SLUG}}.html">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/katex/katex.min.css">
+  <link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到正文</a>
+
+  <header class="site-header wrap">
+    <a class="brand" href="../index.html" aria-label="{{SITE_NAME}} · 首页">
+      <span class="brand-mark" aria-hidden="true">{{SITE_MARK}}</span>
+      <span class="brand-copy">
+        <strong>{{SITE_NAME}}</strong>
+        <small>FIELD NOTES · KARDS</small>
+      </span>
+    </a>
+    <nav class="site-nav" aria-label="主导航">
+      <a href="../index.html#decks">卡组</a>
+      <a href="../index.html#latest">文章</a>
+      <a href="../about.html">关于</a>
+    </nav>
+  </header>
+
+  <main id="main" class="wrap">
+    <nav class="article-nav" aria-label="返回卡组列表">
+      <a href="../index.html#decks">← 卡组档案</a>
+    </nav>
+
+    <header class="deck-detail-header">
+      <div class="deck-tags">
+        <span>{{DECK_FACTION}}</span>
+        <span>{{DECK_FORMAT}}</span>
+      </div>
+      <h1>{{DECK_NAME}}</h1>
+      <p class="deck-detail-intro">{{DECK_INTRO}}</p>
+    </header>
+
+    <div class="deck-detail-layout">
+      <div class="deck-detail-main">
+        {{DECK_IMAGE}}
+
+        <div class="prose deck-detail-prose">
+{{DECK_DETAIL}}
+        </div>
+
+        <section class="deck-guide-section" aria-labelledby="guides-title">
+          <div class="section-head">
+            <div>
+              <p class="eyebrow">Field Reports</p>
+              <h2 id="guides-title">关联攻略</h2>
+            </div>
+            <span>{{DECK_GUIDE_COUNT}} 篇</span>
+          </div>
+          {{DECK_GUIDES}}
+        </section>
+      </div>
+
+      <aside class="deck-detail-side">
+        <div class="deck-side-block">
+          <p class="deck-side-label">Deck Code</p>
+          {{DECK_CODE}}
+          <p class="deck-side-note">在 KARDS 中导入卡组代码即可使用。</p>
+        </div>
+        <div class="deck-side-block deck-side-meta">
+          <p class="deck-side-label">Card Pack</p>
+          <dl>
+            <div><dt>阵营</dt><dd>{{DECK_FACTION}}</dd></div>
+            <div><dt>赛制</dt><dd>{{DECK_FORMAT}}</dd></div>
+          </dl>
+          <a class="deck-back-link" href="../index.html#decks">← 返回卡组推荐</a>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer wrap">
+    <p>© {{YEAR}} {{SITE_NAME}}</p>
+    <p>非官方粉丝站，与 1939 Games 无关。KARDS 及相关素材版权归其所有者。</p>
+  </footer>
+
+  <script src="../assets/deck-actions.js"></script>
+</body>
+</html>

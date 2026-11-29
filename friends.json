@@ -1,0 +1,26 @@
+[
+    {
+        "id":  "friend-daily",
+        "name":  "日常博客",
+        "url":  "https://exp10re.github.io/ExpBlogTest/",
+        "description":  "日常随笔、生活记录和另一个写作台。",
+        "mark":  "日",
+        "avatar":  "",
+        "bilibiliMid":  "",
+        "sort":  10,
+        "visible":  true,
+        "updatedAt":  "2026-11-29T18:23:03.5071216Z"
+    },
+    {
+        "id":  "friend-bilibili-exp10re",
+        "name":  "Bilibili · Exp10re",
+        "url":  "https://space.bilibili.com/593013582",
+        "description":  "Exp10re 的 B 站主页。",
+        "mark":  "B",
+        "avatar":  "assets/images/friends/bilibili-593013582.webp",
+        "bilibiliMid":  "593013582",
+        "sort":  20,
+        "visible":  true,
+        "updatedAt":  "2026-11-29T18:23:03.5145214Z"
+    }
+]

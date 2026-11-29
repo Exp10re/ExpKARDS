@@ -30,13 +30,17 @@ decks/<slug>.html
 
 ## 友链
 
-友链配置在 `site.json` 的 `friends` 数组，构建后会显示在页面底部「友链」区和导航里。当前指向：
+友链数据在 `friends.json`，由写作台的「友链」管理页面维护。构建后会生成独立的 `friends.html`，并在导航中显示。
+
+当前友链：
 
 - 日常博客：<https://exp10re.github.io/ExpBlogTest/>
 - Bilibili · Exp10re：<https://space.bilibili.com/593013582>
+
+B 站头像会从 B 站资料接口抓取，保存到 `assets/images/friends/`。
 
 ## 说明
 
 - 非官方粉丝站，与 1939 Games 无关。
 - KARDS 及相关素材版权归其所有者。
-- 不要直接编辑生成的 `index.html`、`posts/*.html` 和 `decks/*.html`。
+- 不要直接编辑生成的 `index.html`、`posts/*.html`、`decks/*.html` 和 `friends.html`。

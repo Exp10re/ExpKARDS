@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>文章总览 · {{SITE_NAME}}</title>
+  <meta name="description" content="{{SITE_NAME}} 的全部文章，按推荐权重和日期排序。">
+  <meta name="theme-color" content="#12160f">
+  <link rel="canonical" href="{{SITE_URL}}/posts.html">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到正文</a>
+
+  <header class="site-header wrap">
+    <a class="brand" href="index.html" aria-label="{{SITE_NAME}} · 首页">
+      <span class="brand-mark" aria-hidden="true">{{SITE_MARK}}</span>
+      <span class="brand-copy">
+        <strong>{{SITE_NAME}}</strong>
+        <small>FIELD NOTES · KARDS</small>
+      </span>
+    </a>
+    <nav class="site-nav" aria-label="主导航">
+      <a href="decks.html">卡组</a>
+      <a href="posts.html" aria-current="page">文章</a>
+      <a href="friends.html">友链</a>
+      <a href="about.html">关于</a>
+    </nav>
+  </header>
+
+  <main id="main" class="wrap post-library-page">
+    <header class="post-library-head">
+      <p class="eyebrow">Dispatches</p>
+      <div class="post-library-title-row">
+        <h1>文章总览</h1>
+        <span>{{POST_LIBRARY_COUNT}} 篇文章</span>
+      </div>
+      <p class="post-library-intro">按推荐权重从高到低，再按日期从新到旧。</p>
+    </header>
+
+    <section class="post-library-toolbar" aria-label="文章筛选">
+      <label class="post-filter-search">
+        <input id="postSearch" type="search" placeholder="搜索标题、摘要或作者…" autocomplete="off">
+      </label>
+      <select id="postCategory" aria-label="按分类筛选"><option value="">全部分类</option></select>
+      <select id="postAuthor" aria-label="按作者筛选"><option value="">全部作者</option></select>
+      <button id="resetPostFilters" class="post-filter-reset" type="button">重置</button>
+    </section>
+
+    <div class="post-library-meta">
+      <span id="postResults">共 {{POST_LIBRARY_COUNT}} 篇</span>
+      <span>推荐权重优先</span>
+    </div>
+
+    <ol class="post-list post-library-list" id="postLibraryList">
+{{POST_LIBRARY_LIST}}
+    </ol>
+
+    <p class="post-library-empty" id="postLibraryEmpty" hidden>没有符合条件的文章。</p>
+    <div class="post-library-more">
+      <button id="postLoadMore" class="post-load-more" type="button" hidden>加载更多</button>
+    </div>
+  </main>
+
+  <footer class="site-footer wrap">
+    <p>© {{YEAR}} {{SITE_NAME}}</p>
+    <p>非官方粉丝站，与 1939 Games 无关。KARDS 及相关素材版权归其所有者。</p>
+  </footer>
+
+  <script src="assets/post-library.js"></script>
+</body>
+</html>

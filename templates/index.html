@@ -62,7 +62,7 @@
     </a>
     <nav class="site-nav" aria-label="主导航">
       <a href="decks.html">卡组</a>
-      <a href="#latest" aria-current="page">文章</a>
+      <a href="posts.html" aria-current="page">文章</a>
       <a href="friends.html">友链</a>
       <a href="about.html">关于</a>
     </nav>
@@ -95,7 +95,10 @@
           <p class="eyebrow">Dispatches</p>
           <h2 id="latest-posts">最新文章</h2>
         </div>
-        <span>共 {{POST_COUNT}} 篇</span>
+        <div class="post-index-side">
+          <span>共 {{POST_COUNT}} 篇</span>
+          <a href="posts.html">全部文章 <span aria-hidden="true">→</span></a>
+        </div>
       </div>
       <ol class="post-list">
 {{POST_LIST}}

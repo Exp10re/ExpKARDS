@@ -39,7 +39,7 @@
 /* ---------- page transitions ---------- */
 
 main#main {
-  animation: page-content-in 0.28s var(--ease) both;
+  animation: page-content-in 0.28s var(--ease) backwards;
 }
 
 html.is-page-leaving main#main {

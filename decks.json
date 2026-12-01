@@ -189,5 +189,32 @@
     "thumbnail": "",
     "visible": true,
     "updatedAt": "2026-11-30T16:55:44.835Z"
+  },
+  {
+    "id": "deck-3ceb3383-c55b-402e-8a3b-23e577b8cd15",
+    "slug": "germany-france-miracle-car",
+    "name": "德法灵车",
+    "faction": "德国 / 法国",
+    "mainFaction": "德国",
+    "mainFactionSlug": "germany",
+    "allyFaction": "法国",
+    "allyFactionSlug": "france",
+    "playstyle": "奇迹",
+    "playstyleSlug": "miracle",
+    "format": "预备",
+    "code": "奇迹与你\nMajor power: germany\nAlly: france\nHQ: ARDENNES\n\ngermany:\n1x (1K) 158. NACHSCHUB\n1x (1K) 30. INFANTRY REGIMENT\n3x (1K) 738. JÄGER REGIMENT\n2x (1K) ARADO AR 196\n3x (1K) BUZZ BOMB\n1x (1K) FAST HEINZ\n1x (1K) GREIF\n3x (1K) PANZER II-A\n4x (1K) Sd Kfz 10 PAK 38\n3x (1K) Sd KFz 222\n4x (1K) SUPPORT COLUMN\n3x (1K) SUPPRESSION\n3x (1K) TANK WEDGE\n1x (3K) BLITZKRIEG\n2x (4K) ENIGMA\n1x (4K) FRONT AND HOMELAND\n1x (5K) A BRIDGE TOO FAR\n\nfrance:\n2x (5K) PHONEY WAR\n\n%%16|2S303N3WoOwCxp;2Z3XgJ;3f4A4vE4oUq8;lOux",
+    "intro": "经典赛德法灵车，带上了 144 和桥，对策站产的变体。",
+    "detail": "",
+    "image": "assets/images/2026/12/6ab9bb61750710dc.webp",
+    "postSlugs": [],
+    "sort": 100,
+    "date": "2026-10-05",
+    "featured": false,
+    "live": false,
+    "version": "火山环带版本",
+    "author": "无",
+    "thumbnail": "",
+    "visible": true,
+    "updatedAt": "2026-12-01T05:17:58.756Z"
   }
 ]

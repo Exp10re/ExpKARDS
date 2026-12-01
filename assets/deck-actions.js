@@ -22,6 +22,17 @@
       var text = code ? code.textContent : "";
       if (!text) return;
 
+      var lines = text
+        .split(/\r?\n/)
+        .map(function (line) {
+          return line.trim();
+        })
+        .filter(Boolean);
+      var lastLine = lines[lines.length - 1] || "";
+      if (lastLine.indexOf("%%") === 0) {
+        text = lastLine;
+      }
+
       var done = function () {
         var original = button.textContent;
         button.textContent = "已复制";

@@ -11,22 +11,44 @@
     "playstyle": "中速",
     "playstyleSlug": "midrange",
     "format": "标准",
-    "code": "\"Re:scue//Me 2.5\"\nMajor power: soviet\nAlly: anzac\nHQ: BRYANSK\n\nsoviet:\n1x (1K) 329th ENGINEER BATTALION\n3x (1K) 3rd MORSKOI PEKHOTY\n1x (1K) 97th RIFLES\n1x (1K) EXPOSED\n1x (1K) SURVEIL\n1x (2K) 289th GATCHINA\n3x (3K) 216th GUARDS\n2x (3K) 44th SILESIA\n3x (3K) 55th RIFLES\n1x (3K) 641st RIFLES\n1x (3K) ILYUSHIN IL-10\n1x (3K) SOVIET MILITARY RESEARCH\n2x (3K) STZ-5 KATYUSHA\n1x (4K) 336th GUARDS NAVAL\n1x (5K) 909th ROSLAVL\n1x (6K) KV-1 1941\n1x (7K) VICTORY BANNERS\n1x (8K) MONASTYR\n1x (9K) 4th GUARDS RIFLES\n\nanzac:\n2x (1K) DINGO\n4x (2K) TASK FORCE 44\n2x (3K) RAAF WALRUS\n2x (4K) MATILDA FROG\n1x (4K) REPEL THE ATTACK\n1x (8K) THE ANZAC SPIRIT\n\n%%4a|8C9bDJjWppqTt3tmu4vewmwqycyXz2z5;E0wwxWxXzx;xmz0zC;y9",
+    "code": "\"Re:scue//Me 2.8\"\nMajor power: soviet\nAlly: anzac\nHQ: BRYANSK\n\nsoviet:\n1x (1K) 329th ENGINEER BATTALION\n3x (1K) 3rd MORSKOI PEKHOTY\n1x (1K) 97th RIFLES\n1x (1K) EXPOSED\n2x (1K) SURVEIL\n1x (2K) 289th GATCHINA\n2x (3K) 216th GUARDS\n2x (3K) 44th SILESIA\n3x (3K) 55th RIFLES\n1x (3K) 641st RIFLES\n1x (3K) ILYUSHIN IL-10\n1x (3K) SOVIET MILITARY RESEARCH\n2x (3K) STZ-5 KATYUSHA\n1x (4K) 336th GUARDS NAVAL\n1x (5K) 909th ROSLAVL\n1x (6K) KV-1 1941\n1x (7K) VICTORY BANNERS\n1x (8K) MONASTYR\n1x (9K) 4th GUARDS RIFLES\n\nanzac:\n2x (1K) DINGO\n4x (2K) TASK FORCE 44\n2x (3K) RAAF WALRUS\n2x (4K) MATILDA FROG\n1x (4K) REPEL THE ATTACK\n1x (8K) THE ANZAC SPIRIT\n\n%%4a|8C9bDJjWppqTt3tmvewmwqycyXz2z5;E0u4wwxWxXz0zx;xmzC;y9",
+    "codeName": "\"Re:scue//Me 2.8\"",
     "intro": "中速节奏卡组，靠小解牌和小节奏混过前期，中期依靠优秀的返场和质量组件打出节奏，后期利用旗子，金 KV 等优质终端进行斩杀。",
     "detail": "Re:scue//Me 个无敌卡组。",
-    "image": "assets/images/2026/11/44115ba550c640a4.webp",
+    "image": "assets/images/2026/12/915a5b0b4ab2748d.webp",
+    "versions": [
+      {
+        "id": "ver-deck-ad9dbce8-e3e8-4737-8878-dcded04cded9-1",
+        "date": "2026-12-02",
+        "code": "\"Re:scue//Me 2.8\"\nMajor power: soviet\nAlly: anzac\nHQ: BRYANSK\n\nsoviet:\n1x (1K) 329th ENGINEER BATTALION\n3x (1K) 3rd MORSKOI PEKHOTY\n1x (1K) 97th RIFLES\n1x (1K) EXPOSED\n2x (1K) SURVEIL\n1x (2K) 289th GATCHINA\n2x (3K) 216th GUARDS\n2x (3K) 44th SILESIA\n3x (3K) 55th RIFLES\n1x (3K) 641st RIFLES\n1x (3K) ILYUSHIN IL-10\n1x (3K) SOVIET MILITARY RESEARCH\n2x (3K) STZ-5 KATYUSHA\n1x (4K) 336th GUARDS NAVAL\n1x (5K) 909th ROSLAVL\n1x (6K) KV-1 1941\n1x (7K) VICTORY BANNERS\n1x (8K) MONASTYR\n1x (9K) 4th GUARDS RIFLES\n\nanzac:\n2x (1K) DINGO\n4x (2K) TASK FORCE 44\n2x (3K) RAAF WALRUS\n2x (4K) MATILDA FROG\n1x (4K) REPEL THE ATTACK\n1x (8K) THE ANZAC SPIRIT\n\n%%4a|8C9bDJjWppqTt3tmvewmwqycyXz2z5;E0u4wwxWxXz0zx;xmzC;y9",
+        "codeName": "\"Re:scue//Me 2.8\"",
+        "image": "assets/images/2026/12/915a5b0b4ab2748d.webp",
+        "thumbnail": "",
+        "updatedAt": "2026-12-01T18:00:40.956Z"
+      },
+      {
+        "id": "ver-deck-ad9dbce8-e3e8-4737-8878-dcded04cded9-1",
+        "date": "2026-11-29",
+        "code": "\"Re:scue//Me 2.5\"\nMajor power: soviet\nAlly: anzac\nHQ: BRYANSK\n\nsoviet:\n1x (1K) 329th ENGINEER BATTALION\n3x (1K) 3rd MORSKOI PEKHOTY\n1x (1K) 97th RIFLES\n1x (1K) EXPOSED\n1x (1K) SURVEIL\n1x (2K) 289th GATCHINA\n3x (3K) 216th GUARDS\n2x (3K) 44th SILESIA\n3x (3K) 55th RIFLES\n1x (3K) 641st RIFLES\n1x (3K) ILYUSHIN IL-10\n1x (3K) SOVIET MILITARY RESEARCH\n2x (3K) STZ-5 KATYUSHA\n1x (4K) 336th GUARDS NAVAL\n1x (5K) 909th ROSLAVL\n1x (6K) KV-1 1941\n1x (7K) VICTORY BANNERS\n1x (8K) MONASTYR\n1x (9K) 4th GUARDS RIFLES\n\nanzac:\n2x (1K) DINGO\n4x (2K) TASK FORCE 44\n2x (3K) RAAF WALRUS\n2x (4K) MATILDA FROG\n1x (4K) REPEL THE ATTACK\n1x (8K) THE ANZAC SPIRIT\n\n%%4a|8C9bDJjWppqTt3tmu4vewmwqycyXz2z5;E0wwxWxXzx;xmz0zC;y9",
+        "codeName": "\"Re:scue//Me 2.5\"",
+        "image": "assets/images/2026/11/44115ba550c640a4.webp",
+        "thumbnail": "",
+        "updatedAt": "2026-12-01T18:00:40.956Z"
+      }
+    ],
     "postSlugs": [
       "how-2-use-surveil"
     ],
     "sort": 100,
-    "date": "2026-11-29",
+    "date": "2026-12-02",
     "featured": true,
     "live": true,
     "version": "火山环带版本",
+    "versionName": "火山环带版本",
     "author": "无",
     "thumbnail": "",
     "visible": true,
-    "updatedAt": "2026-11-29T19:54:51.180Z"
+    "updatedAt": "2026-12-01T18:00:40.956Z"
   },
   {
     "id": "deck-f472beaf-5824-483f-abe2-b7a29b8c4a8f",
@@ -53,7 +75,20 @@
     "author": "无",
     "thumbnail": "",
     "visible": true,
-    "updatedAt": "2026-11-29T19:00:17.808Z"
+    "updatedAt": "2026-11-29T19:00:17.808Z",
+    "versionName": "火山环带版本",
+    "codeName": "[26.09 Astral 14.1]",
+    "versions": [
+      {
+        "id": "ver-deck-f472beaf-5824-483f-abe2-b7a29b8c4a8f-1",
+        "date": "2026-09-30",
+        "code": "[26.09 Astral 14.1]\nMajor power: japan\nAlly: anzac\nHQ: RANGOON\n\njapan:\n1x (1K) 1st SIGNAL REGIMENT\n2x (1K) 3rd YOKOSUKA\n2x (1K) 5th SASEBO SNLF\n1x (1K) EXPANSION\n2x (1K) SHIBATA REGIMENT\n3x (1K) TYPE 93\n3x (2K) 238th REGIMENT\n2x (2K) FEROCIOUS ASSAULT\n1x (3K) 2nd RAIDING BRIGADE\n1x (3K) 77th REGIMENT\n1x (3K) IJN SHINANO\n1x (3K) Ki-30 ANN\n1x (3K) Ki-46 DINAH III\n1x (3K) SPECIAL ATTACK\n3x (3K) YOKOSUKA E14Y\n1x (4K) J2M RAIDEN\n1x (6K) KAWANISHI H8K\n\nanzac:\n4x (1K) DINGO\n2x (2K) TASK FORCE 44\n1x (3K) 2/2nd PIONEERS\n2x (3K) RAAF WALRUS\n2x (4K) MATILDA FROG\n1x (4K) REPEL THE ATTACK\n\n%%3a|5Z6B6yDJEahHm6qDrky2zqzv;7aE7lktFxWy9zx;7ltKzs;xX",
+        "codeName": "[26.09 Astral 14.1]",
+        "image": "assets/images/2026/11/8d102caa17422ca7.webp",
+        "thumbnail": "",
+        "updatedAt": "2026-11-29T19:00:17.808Z"
+      }
+    ]
   },
   {
     "id": "deck-8e0abc29-4f87-4eaa-886e-f88af7e63971",
@@ -80,7 +115,20 @@
     "author": "我要飞",
     "thumbnail": "",
     "visible": true,
-    "updatedAt": "2026-12-01T05:18:11.229Z"
+    "updatedAt": "2026-12-01T05:18:11.229Z",
+    "versionName": "火山环带版本",
+    "codeName": "[26.09 Fallen.]",
+    "versions": [
+      {
+        "id": "ver-deck-8e0abc29-4f87-4eaa-886e-f88af7e63971-1",
+        "date": "2026-09-29",
+        "code": "[26.09 Fallen.]\nMajor power: britain\nAlly: japan\nHQ: LONDON\n\nbritain:\n1x (1K) 85 PIONEER COMPANY\n2x (1K) MIDDLESEX REGIMENT\n4x (1K) No. 46 COMMANDO\n4x (1K) No. 9 COMMANDO\n1x (1K) PROTECTED CONVOY\n4x (2K) 2nd WEST AFRICA\n1x (3K) ULTRA\n1x (4K) 70th BRIGADE\n1x (4K) DAYLIGHT BOMBING\n2x (4K) MOSQUITO B Mk IV\n1x (4K) SINCERELY YOURS\n2x (4K) THE HOLY BOYS\n1x (5K) BLACK WATCH\n1x (5K) SHELLING\n1x (6K) WAVE AFTER WAVE\n1x (7K) CHURCHILL Mk III AVRE\n1x (7K) QUEEN'S OWN\n1x (7K) WELLINGTON\n\njapan:\n3x (2K) 238th REGIMENT\n3x (3K) YOKOSUKA E14Y\n1x (4K) J2M RAIDEN\n2x (4K) SOUTHERN PLAN\n\n%%23|0a0B0w191dEagFjelroopWsQtT;DQjOsRw8;tKzs;DRoxyH",
+        "codeName": "[26.09 Fallen.]",
+        "image": "assets/images/2026/11/67ad74d0335f812f.webp",
+        "thumbnail": "",
+        "updatedAt": "2026-12-01T05:18:11.229Z"
+      }
+    ]
   },
   {
     "id": "deck-3f5aec83-c9e8-4241-86a4-706566f59383",
@@ -107,7 +155,20 @@
     "author": "无",
     "thumbnail": "",
     "visible": true,
-    "updatedAt": "2026-11-29T19:06:23.108Z"
+    "updatedAt": "2026-11-29T19:06:23.108Z",
+    "versionName": "澳新军团版本",
+    "codeName": "[26.07 Astral 11.2]",
+    "versions": [
+      {
+        "id": "ver-deck-3f5aec83-c9e8-4241-86a4-706566f59383-1",
+        "date": "2026-07-30",
+        "code": "[26.07 Astral 11.2]\nMajor power: japan\nAlly: anzac\nHQ: RANGOON\n\njapan:\n1x (1K) 1st SIGNAL REGIMENT\n2x (1K) 3rd YOKOSUKA\n2x (1K) 5th SASEBO SNLF\n2x (1K) SHIBATA REGIMENT\n2x (1K) TYPE 93\n3x (2K) 238th REGIMENT\n2x (2K) OVERPOWER\n1x (3K) 151st INFANTRY REGIMENT\n1x (3K) 2nd RAIDING BRIGADE\n1x (3K) 9th GUARDS REGIMENT\n1x (3K) IJN SHINANO\n1x (3K) IMPERIAL RESEARCH\n1x (3K) Ki-30 ANN\n1x (3K) Ki-46 DINAH III\n1x (3K) KYOTO REGIMENT\n1x (3K) SPECIAL ATTACK\n3x (3K) YOKOSUKA E14Y\n1x (6K) KAWANISHI H8K\n\nanzac:\n4x (1K) DINGO\n2x (2K) TASK FORCE 44\n2x (3K) 2/2nd PIONEERS\n3x (3K) COASTWATCHERS\n1x (3K) RAAF WALRUS\n\n%%3a|6B6yhHm6rktGx2x5znzqzvzx;7a7llktFwXy2y9;tKxYzs;xX",
+        "codeName": "[26.07 Astral 11.2]",
+        "image": "assets/images/2026/11/01ee23927351aacf.webp",
+        "thumbnail": "",
+        "updatedAt": "2026-11-29T19:06:23.108Z"
+      }
+    ]
   },
   {
     "id": "deck-4e43d67a-f010-4b69-a4d7-8e153ecd2200",
@@ -134,7 +195,20 @@
     "author": "无",
     "thumbnail": "",
     "visible": true,
-    "updatedAt": "2026-11-29T19:48:52.777Z"
+    "updatedAt": "2026-11-29T19:48:52.777Z",
+    "versionName": "联合战线版本",
+    "codeName": "[25.03 life is short",
+    "versions": [
+      {
+        "id": "ver-deck-4e43d67a-f010-4b69-a4d7-8e153ecd2200-1",
+        "date": "2025-03-30",
+        "code": "[25.03 life is short\nMajor power: Germany\nAlly: France\nHQ: ARDENNES\n\nGermany:\n3x (1K) 738. JÄGER REGIMENT\n1x (1K) ARADO AR 196\n3x (1K) AUNT FRIEDA\n3x (1K) SUPPRESSION\n1x (1K) THROUGH THE BREACH\n2x (2K) 22. INFANTRY REGIMENT\n2x (2K) BLITZ DOCTRINE\n3x (2K) PANZER 35(t)\n1x (2K) SHIFTING ATTACK\n1x (2K) WIRBELWIND\n1x (3K) REICH RESEARCH\n1x (4K) ENIGMA\n1x (4K) PANZER III-H\n1x (4K) PANZER III-J LATE\n1x (4K) SALAMANDER\n2x (5K) 20. PANZERGRENADIER\n1x (5K) CROSSFIRE\n2x (5K) HENSCHEL HS 129\n1x (6K) KOMET\n\nFrance:\n4x (0K) 13e DRAGONS\n2x (3K) BLOCH MB.152\n2x (3K) SOMUA S35\n\n%%16|2Z3X3Y4G4seYjhoKq9qevg;3QhanwoPrSvh;3f4poUqb;rV",
+        "codeName": "[25.03 life is short",
+        "image": "assets/images/2026/11/e393b08926b89eca.webp",
+        "thumbnail": "",
+        "updatedAt": "2026-11-29T19:48:52.777Z"
+      }
+    ]
   },
   {
     "id": "deck-2a41addf-8e02-4dd1-a265-f70b2048a3c8",
@@ -161,7 +235,20 @@
     "author": "Exp10re",
     "thumbnail": "",
     "visible": true,
-    "updatedAt": "2026-11-29T19:49:12.491Z"
+    "updatedAt": "2026-11-29T19:49:12.491Z",
+    "versionName": "血与铁版本",
+    "codeName": "[25.02 Art is long]",
+    "versions": [
+      {
+        "id": "ver-deck-2a41addf-8e02-4dd1-a265-f70b2048a3c8-1",
+        "date": "2025-02-28",
+        "code": "[25.02 Art is long]\nMajor power: germany\nAlly: usa\nHQ: ARDENNES\n\ngermany:\n1x (1K) 158. NACHSCHUB\n3x (1K) 738. JÄGER REGIMENT\n2x (1K) ARADO AR 196\n3x (1K) AUNT FRIEDA\n2x (1K) SUPPRESSION\n1x (2K) BLITZ DOCTRINE\n3x (2K) PANZER 35(t)\n2x (2K) WIRBELWIND\n2x (3K) BREAKTHROUGH\n2x (4K) BF 110 C ZERSTÖRER\n2x (4K) PANZER III-H\n1x (4K) PANZER III-J LATE\n1x (4K) SKY BARONS\n2x (5K) 20. PANZERGRENADIER\n1x (6K) KOMET\n\nusa:\n1x (1K) 10th ENGINEERS BATTALION\n4x (1K) 164th INFANTRY REGIMENT\n2x (1K) FOR FREEDOM\n4x (3K) CALLIOPE\n\n%%15|3b3N3YcsoPqe;2T3f3X4G4sbqjLnw;4poUqb;dlrc",
+        "codeName": "[25.02 Art is long]",
+        "image": "assets/images/2026/11/66c4d542ba4f3ab6.webp",
+        "thumbnail": "",
+        "updatedAt": "2026-11-29T19:49:12.491Z"
+      }
+    ]
   },
   {
     "id": "deck-798540e8-cb3c-40f2-96b8-e8949b1a0ca5",
@@ -188,7 +275,20 @@
     "author": "随星所遇",
     "thumbnail": "",
     "visible": true,
-    "updatedAt": "2026-11-30T16:55:44.835Z"
+    "updatedAt": "2026-11-30T16:55:44.835Z",
+    "versionName": "火山环带版本",
+    "codeName": "德澳大跳",
+    "versions": [
+      {
+        "id": "ver-deck-798540e8-cb3c-40f2-96b8-e8949b1a0ca5-1",
+        "date": "2026-11-05",
+        "code": "德澳大跳\nMajor power: germany\nAlly: anzac\nHQ: 但泽\n\ngermany:\n1x (1K) 第 158 补给营\n1x (1K) 嗡嗡炸弹\n2x (1K) 抑制\n2x (1K) 暂避锋芒\n2x (1K) Ar 196\n4x (2K) 第 957 国民掷弹兵团\n1x (2K) 征服\n1x (2K) 转变攻击\n1x (2K) He 115\n1x (3K) 德意志帝国研发\n2x (4K) 第 40 装甲掷弹兵团\n1x (4K) He 162 蝾螈\n1x (5K) 交叉火力\n1x (5K) Fw 190 A-3/U3\n2x (5K) Hs 129\n1x (5K) KM 提尔皮茨号\n1x (6K) 黑桃 A 师\n1x (10K) 利奥波德\n1x (12K) 鼠式坦克\n\nanzac:\n4x (2K) 第 44 特混舰队\n3x (3K) 新西兰陆军护理队\n2x (3K) RAAF 海象\n1x (4K) 击退进攻\n2x (8K) 澳新军团精神\n\n%%1a|3N4zDJeYgUiaoKq8q9qfu0vgwFxr;3f3XvhwJwMyczx;yd;tsy9",
+        "codeName": "德澳大跳",
+        "image": "assets/images/2026/12/15e51a3698cdaefc.webp",
+        "thumbnail": "",
+        "updatedAt": "2026-11-30T16:55:44.835Z"
+      }
+    ]
   },
   {
     "id": "deck-3ceb3383-c55b-402e-8a3b-23e577b8cd15",
@@ -215,6 +315,19 @@
     "author": "BadHerry",
     "thumbnail": "",
     "visible": true,
-    "updatedAt": "2026-12-01T08:20:01.711Z"
+    "updatedAt": "2026-12-01T08:20:01.711Z",
+    "versionName": "火山环带版本",
+    "codeName": "奇迹与你",
+    "versions": [
+      {
+        "id": "ver-deck-3ceb3383-c55b-402e-8a3b-23e577b8cd15-1",
+        "date": "2026-10-05",
+        "code": "奇迹与你\nMajor power: germany\nAlly: france\nHQ: ARDENNES\n\ngermany:\n1x (1K) 158. NACHSCHUB\n1x (1K) 30. INFANTRY REGIMENT\n3x (1K) 738. JÄGER REGIMENT\n2x (1K) ARADO AR 196\n3x (1K) BUZZ BOMB\n1x (1K) FAST HEINZ\n1x (1K) GREIF\n3x (1K) PANZER II-A\n4x (1K) Sd Kfz 10 PAK 38\n3x (1K) Sd KFz 222\n4x (1K) SUPPORT COLUMN\n3x (1K) SUPPRESSION\n3x (1K) TANK WEDGE\n1x (3K) BLITZKRIEG\n2x (4K) ENIGMA\n1x (4K) FRONT AND HOMELAND\n1x (5K) A BRIDGE TOO FAR\n\nfrance:\n2x (5K) PHONEY WAR\n\n%%16|2S303N3WoOwCxp;2Z3XgJ;3f4A4vE4oUq8;lOux",
+        "codeName": "奇迹与你",
+        "image": "assets/images/2026/12/6ab9bb61750710dc.webp",
+        "thumbnail": "",
+        "updatedAt": "2026-12-01T08:20:01.711Z"
+      }
+    ]
   }
 ]

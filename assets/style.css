@@ -1861,6 +1861,20 @@ html.intro-enabled body {
   font-size: 8.5px;
 }
 
+.deck-code-name-tag {
+  color: var(--brass-soft);
+  font-family: var(--mono);
+  font-size: 8.5px;
+}
+
+.deck-code-name {
+  margin: -2px 0 13px;
+  color: var(--brass-soft);
+  font-family: var(--mono);
+  font-size: 10px;
+  letter-spacing: 0.03em;
+}
+
 .deck-author {
   color: var(--muted);
 }

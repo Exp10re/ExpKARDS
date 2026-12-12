@@ -338,5 +338,47 @@
         "updatedAt": "2026-12-01T08:20:01.711Z"
       }
     ]
+  },
+  {
+    "id": "deck-a48abbec-f0c1-4f05-a838-da2cbb20cf4f",
+    "slug": "soviet-anzac-midrange-2",
+    "name": "苏澳中速 2",
+    "faction": "苏联 / 澳新",
+    "mainFaction": "苏联",
+    "mainFactionSlug": "soviet",
+    "allyFaction": "澳新",
+    "allyFactionSlug": "anzac",
+    "playstyle": "中速",
+    "playstyleSlug": "midrange",
+    "format": "标准",
+    "code": "\"Re:scue//Me 5.1\"\nMajor power: soviet\nAlly: anzac\nHQ: BRYANSK\n\nsoviet:\n1x (1K) 329th ENGINEER BATTALION\n1x (1K) SURVEIL\n1x (2K) 211th BASARGINO\n1x (2K) 289th GATCHINA\n2x (2K) 60th CAVALRY REGIMENT\n2x (2K) PLANNED OFFENSIVE\n2x (3K) 44th SILESIA\n3x (3K) 55th RIFLES\n2x (3K) DEBRECEN DIVISION\n2x (3K) FORM BATTLE LINE\n1x (3K) ILYUSHIN IL-10\n1x (3K) LITTLE COBRA\n1x (3K) SOVIET MILITARY RESEARCH\n2x (3K) STZ-5 KATYUSHA\n1x (4K) 336th GUARDS NAVAL\n1x (5K) 909th ROSLAVL\n1x (6K) KV-1 1941\n1x (7K) VICTORY BANNERS\n1x (8K) MONASTYR\n\nanzac:\n3x (1K) DINGO\n4x (2K) TASK FORCE 44\n1x (3K) RAAF WALRUS\n2x (4K) MATILDA FROG\n1x (5K) REPEL THE ATTACK\n1x (8K) THE ANZAC SPIRIT\n\n%%4a|8C9bDJEXjWt3tmu4vevfwqycyXz5zx;E0F3F7jZwwxWyV;xmxX;y9",
+    "codeName": "\"Re:scue//Me 5.1\"",
+    "intro": "与上版本苏澳类似的思路，依托 224 326 这两张强力针对卡保证对主流卡组的高胜率。",
+    "detail": "",
+    "image": "assets/images/2026/12/84e19a6fadcc3017.webp",
+    "versions": [
+      {
+        "id": "ver-6f43e35d-6ffd-40e5-a283-727d4bb20e0f",
+        "date": "2026-12-11",
+        "code": "\"Re:scue//Me 5.1\"\nMajor power: soviet\nAlly: anzac\nHQ: BRYANSK\n\nsoviet:\n1x (1K) 329th ENGINEER BATTALION\n1x (1K) SURVEIL\n1x (2K) 211th BASARGINO\n1x (2K) 289th GATCHINA\n2x (2K) 60th CAVALRY REGIMENT\n2x (2K) PLANNED OFFENSIVE\n2x (3K) 44th SILESIA\n3x (3K) 55th RIFLES\n2x (3K) DEBRECEN DIVISION\n2x (3K) FORM BATTLE LINE\n1x (3K) ILYUSHIN IL-10\n1x (3K) LITTLE COBRA\n1x (3K) SOVIET MILITARY RESEARCH\n2x (3K) STZ-5 KATYUSHA\n1x (4K) 336th GUARDS NAVAL\n1x (5K) 909th ROSLAVL\n1x (6K) KV-1 1941\n1x (7K) VICTORY BANNERS\n1x (8K) MONASTYR\n\nanzac:\n3x (1K) DINGO\n4x (2K) TASK FORCE 44\n1x (3K) RAAF WALRUS\n2x (4K) MATILDA FROG\n1x (5K) REPEL THE ATTACK\n1x (8K) THE ANZAC SPIRIT\n\n%%4a|8C9bDJEXjWt3tmu4vevfwqycyXz5zx;E0F3F7jZwwxWyV;xmxX;y9",
+        "codeName": "\"Re:scue//Me 5.1\"",
+        "image": "assets/images/2026/12/84e19a6fadcc3017.webp",
+        "thumbnail": "",
+        "updatedAt": "2026-12-12T11:04:08.955Z"
+      }
+    ],
+    "postSlugs": [
+      "how-2-use-surveil"
+    ],
+    "sort": 100,
+    "date": "2026-12-11",
+    "featured": true,
+    "live": true,
+    "version": "战火号召版本",
+    "versionName": "战火号召版本",
+    "author": "e我不到啊 Exp10re",
+    "thumbnail": "",
+    "visible": true,
+    "updatedAt": "2026-12-12T11:04:08.955Z"
   }
 ]
